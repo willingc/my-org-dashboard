@@ -1,6 +1,6 @@
 {
   "org": "pyladies",
-  "fetched_at": "2026-12-03T06:18:49.769Z",
+  "fetched_at": "2026-12-04T06:13:46.815Z",
   "repos": [
     {
       "name": "pyladies",
@@ -14,7 +14,7 @@
       "pushed_at": "2026-11-11T09:54:17Z",
       "created_at": "2011-04-20T01:34:28Z",
       "language": "JavaScript",
-      "stars": 462,
+      "stars": 463,
       "release": null
     },
     {
@@ -850,8 +850,8 @@
       "fork": false,
       "private": false,
       "open_issues": 18,
-      "open_prs": 1,
-      "pushed_at": "2026-12-03T04:10:21Z",
+      "open_prs": 0,
+      "pushed_at": "2026-12-03T15:18:34Z",
       "created_at": "2023-05-11T19:18:20Z",
       "language": "MDX",
       "stars": 5,
@@ -944,7 +944,7 @@
       "pushed_at": "2026-12-03T02:29:05Z",
       "created_at": "2025-03-18T23:14:49Z",
       "language": "Python",
-      "stars": 29,
+      "stars": 30,
       "release": null
     },
     {

@@ -1,6 +1,6 @@
 {
   "org": "nteract",
-  "fetched_at": "2026-12-03T06:18:43.684Z",
+  "fetched_at": "2026-12-04T06:13:41.854Z",
   "repos": [
     {
       "name": "old-sidecar",
@@ -832,16 +832,16 @@
       "archived": false,
       "fork": false,
       "private": false,
-      "open_issues": 188,
-      "open_prs": 6,
-      "pushed_at": "2026-12-03T04:23:51Z",
+      "open_issues": 176,
+      "open_prs": 5,
+      "pushed_at": "2026-12-04T00:51:08Z",
       "created_at": "2017-03-16T17:46:24Z",
       "language": "TypeScript",
       "stars": 2721,
       "release": {
-        "tag": "v3.15.1",
-        "published_at": "2026-11-30T22:47:10Z",
-        "url": "https://github.com/nteract/semiotic/releases/tag/v3.15.1"
+        "tag": "v3.15.2",
+        "published_at": "2026-12-03T22:29:32Z",
+        "url": "https://github.com/nteract/semiotic/releases/tag/v3.15.2"
       }
     },
     {
@@ -890,7 +890,7 @@
       "pushed_at": "2026-10-05T23:30:41Z",
       "created_at": "2017-07-06T17:17:53Z",
       "language": "Python",
-      "stars": 6502,
+      "stars": 6503,
       "release": null
     },
     {
@@ -1692,12 +1692,12 @@
       "archived": false,
       "fork": false,
       "private": false,
-      "open_issues": 80,
-      "open_prs": 3,
-      "pushed_at": "2026-12-03T06:18:15Z",
+      "open_issues": 74,
+      "open_prs": 6,
+      "pushed_at": "2026-12-04T06:11:30Z",
       "created_at": "2026-02-11T18:18:05Z",
       "language": "TypeScript",
-      "stars": 193,
+      "stars": 194,
       "release": {
         "tag": "v2.11.0-stable.202611261702",
         "published_at": "2026-11-27T03:20:17Z",
@@ -1919,6 +1919,21 @@
       "pushed_at": "2026-11-29T08:27:28Z",
       "created_at": "2026-11-29T08:26:54Z",
       "language": null,
+      "stars": 0,
+      "release": null
+    },
+    {
+      "name": "semiotic-math-lab",
+      "url": "https://github.com/nteract/semiotic-math-lab",
+      "description": "Offline algorithm discovery, formal proofs and reference oracles for Semiotic",
+      "archived": false,
+      "fork": false,
+      "private": false,
+      "open_issues": 0,
+      "open_prs": 0,
+      "pushed_at": "2026-12-03T23:58:56Z",
+      "created_at": "2026-12-03T18:38:24Z",
+      "language": "Lean",
       "stars": 0,
       "release": null
     }
