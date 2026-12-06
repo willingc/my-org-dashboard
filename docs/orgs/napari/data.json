@@ -1,6 +1,6 @@
 {
   "org": "napari",
-  "fetched_at": "2026-12-05T06:12:20.308Z",
+  "fetched_at": "2026-12-06T06:12:48.776Z",
   "repos": [
     {
       "name": "napari-core",
@@ -74,7 +74,7 @@
       "pushed_at": "2026-12-04T16:33:02Z",
       "created_at": "2018-08-13T01:12:28Z",
       "language": "Python",
-      "stars": 2823,
+      "stars": 2822,
       "release": {
         "tag": "v0.10.0",
         "published_at": "2026-10-30T22:14:32Z",
@@ -273,7 +273,7 @@
       "fork": false,
       "private": false,
       "open_issues": 25,
-      "open_prs": 7,
+      "open_prs": 9,
       "pushed_at": "2026-11-26T09:02:05Z",
       "created_at": "2020-12-19T03:46:55Z",
       "language": "Python",
@@ -666,7 +666,7 @@
       "private": false,
       "open_issues": 3,
       "open_prs": 2,
-      "pushed_at": "2026-12-04T08:30:54Z",
+      "pushed_at": "2026-12-05T08:36:49Z",
       "created_at": "2024-03-14T12:01:45Z",
       "language": "Python",
       "stars": 1,
