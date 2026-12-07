@@ -1,6 +1,6 @@
 {
   "org": "jupyterhub",
-  "fetched_at": "2026-12-06T06:12:55.347Z",
+  "fetched_at": "2026-12-07T06:19:52.937Z",
   "repos": [
     {
       "name": "jupyterhub",
@@ -14,7 +14,7 @@
       "pushed_at": "2026-12-04T18:19:29Z",
       "created_at": "2014-06-12T23:22:10Z",
       "language": "Python",
-      "stars": 8370,
+      "stars": 8371,
       "release": null
     },
     {
@@ -409,8 +409,8 @@
       "fork": false,
       "private": false,
       "open_issues": 118,
-      "open_prs": 16,
-      "pushed_at": "2026-11-30T09:01:06Z",
+      "open_prs": 19,
+      "pushed_at": "2026-12-07T05:11:16Z",
       "created_at": "2017-04-10T19:25:35Z",
       "language": "Python",
       "stars": 1728,
@@ -477,8 +477,8 @@
       "fork": false,
       "private": false,
       "open_issues": 48,
-      "open_prs": 6,
-      "pushed_at": "2026-12-05T05:04:49Z",
+      "open_prs": 7,
+      "pushed_at": "2026-12-07T05:03:00Z",
       "created_at": "2017-05-22T19:17:42Z",
       "language": "Python",
       "stars": 83,
@@ -650,7 +650,7 @@
       "fork": false,
       "private": false,
       "open_issues": 135,
-      "open_prs": 6,
+      "open_prs": 7,
       "pushed_at": "2026-11-05T19:43:58Z",
       "created_at": "2018-06-15T22:37:12Z",
       "language": "Python",
@@ -1188,8 +1188,8 @@
       "fork": false,
       "private": false,
       "open_issues": 1,
-      "open_prs": 0,
-      "pushed_at": "2026-12-01T08:33:37Z",
+      "open_prs": 1,
+      "pushed_at": "2026-12-07T05:14:40Z",
       "created_at": "2024-11-24T23:17:24Z",
       "language": "Dockerfile",
       "stars": 7,

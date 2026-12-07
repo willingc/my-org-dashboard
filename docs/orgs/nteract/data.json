@@ -1,6 +1,6 @@
 {
   "org": "nteract",
-  "fetched_at": "2026-12-06T06:13:01.515Z",
+  "fetched_at": "2026-12-07T06:20:01.075Z",
   "repos": [
     {
       "name": "old-sidecar",
@@ -833,11 +833,11 @@
       "fork": false,
       "private": false,
       "open_issues": 176,
-      "open_prs": 7,
-      "pushed_at": "2026-12-05T22:34:56Z",
+      "open_prs": 5,
+      "pushed_at": "2026-12-07T05:17:18Z",
       "created_at": "2017-03-16T17:46:24Z",
       "language": "TypeScript",
-      "stars": 2720,
+      "stars": 2721,
       "release": {
         "tag": "v3.15.2",
         "published_at": "2026-12-03T22:29:32Z",
@@ -890,7 +890,7 @@
       "pushed_at": "2026-10-05T23:30:41Z",
       "created_at": "2017-07-06T17:17:53Z",
       "language": "Python",
-      "stars": 6503,
+      "stars": 6504,
       "release": null
     },
     {
@@ -1692,12 +1692,12 @@
       "archived": false,
       "fork": false,
       "private": false,
-      "open_issues": 66,
-      "open_prs": 1,
-      "pushed_at": "2026-12-06T06:12:43Z",
+      "open_issues": 65,
+      "open_prs": 6,
+      "pushed_at": "2026-12-07T05:53:01Z",
       "created_at": "2026-02-11T18:18:05Z",
       "language": "TypeScript",
-      "stars": 195,
+      "stars": 194,
       "release": {
         "tag": "v2.11.0-stable.202611261702",
         "published_at": "2026-11-27T03:20:17Z",
@@ -1807,7 +1807,7 @@
       "private": false,
       "open_issues": 0,
       "open_prs": 0,
-      "pushed_at": "2026-12-05T10:01:20Z",
+      "pushed_at": "2026-12-06T10:07:52Z",
       "created_at": "2026-04-21T23:36:44Z",
       "language": "Shell",
       "stars": 1,
@@ -1931,7 +1931,7 @@
       "private": false,
       "open_issues": 0,
       "open_prs": 0,
-      "pushed_at": "2026-12-05T22:17:21Z",
+      "pushed_at": "2026-12-06T14:09:14Z",
       "created_at": "2026-12-03T18:38:24Z",
       "language": "Lean",
       "stars": 0,
