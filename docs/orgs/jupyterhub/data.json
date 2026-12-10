@@ -1,6 +1,6 @@
 {
   "org": "jupyterhub",
-  "fetched_at": "2026-12-09T06:16:15.300Z",
+  "fetched_at": "2026-12-10T06:16:21.453Z",
   "repos": [
     {
       "name": "jupyterhub",
@@ -9,12 +9,12 @@
       "archived": false,
       "fork": false,
       "private": false,
-      "open_issues": 195,
+      "open_issues": 194,
       "open_prs": 19,
-      "pushed_at": "2026-12-08T23:07:56Z",
+      "pushed_at": "2026-12-09T21:13:44Z",
       "created_at": "2014-06-12T23:22:10Z",
       "language": "Python",
-      "stars": 8372,
+      "stars": 8371,
       "release": null
     },
     {
@@ -41,7 +41,7 @@
       "private": false,
       "open_issues": 46,
       "open_prs": 6,
-      "pushed_at": "2026-12-08T22:57:37Z",
+      "pushed_at": "2026-12-09T18:46:50Z",
       "created_at": "2014-09-23T21:37:06Z",
       "language": "Python",
       "stars": 443,
@@ -311,7 +311,7 @@
       "pushed_at": "2026-12-07T23:10:12Z",
       "created_at": "2016-10-18T22:02:06Z",
       "language": "Python",
-      "stars": 406,
+      "stars": 407,
       "release": {
         "tag": "v0.8.8",
         "published_at": "2018-12-10T14:39:58Z",
@@ -409,15 +409,15 @@
       "fork": false,
       "private": false,
       "open_issues": 118,
-      "open_prs": 15,
-      "pushed_at": "2026-12-09T05:05:16Z",
+      "open_prs": 14,
+      "pushed_at": "2026-12-09T23:34:36Z",
       "created_at": "2017-04-10T19:25:35Z",
       "language": "Python",
-      "stars": 1728,
+      "stars": 1729,
       "release": {
-        "tag": "4.4.5",
-        "published_at": "2026-11-06T21:39:38Z",
-        "url": "https://github.com/jupyterhub/zero-to-jupyterhub-k8s/releases/tag/4.4.5"
+        "tag": "4.5.0",
+        "published_at": "2026-12-09T23:34:31Z",
+        "url": "https://github.com/jupyterhub/zero-to-jupyterhub-k8s/releases/tag/4.5.0"
       }
     },
     {
@@ -429,7 +429,7 @@
       "private": false,
       "open_issues": 0,
       "open_prs": 0,
-      "pushed_at": "2026-12-08T21:30:27Z",
+      "pushed_at": "2026-12-09T23:52:37Z",
       "created_at": "2017-04-11T02:11:42Z",
       "language": null,
       "stars": 219,
@@ -725,7 +725,7 @@
       "fork": false,
       "private": false,
       "open_issues": 17,
-      "open_prs": 7,
+      "open_prs": 8,
       "pushed_at": "2026-12-07T23:10:57Z",
       "created_at": "2018-11-19T12:17:34Z",
       "language": "Jupyter Notebook",
@@ -1281,6 +1281,21 @@
       "open_prs": 0,
       "pushed_at": "2026-12-08T22:59:08Z",
       "created_at": "2026-12-03T18:22:21Z",
+      "language": null,
+      "stars": 0,
+      "release": null
+    },
+    {
+      "name": "repo2docker-ghsa-7hg6-c637-68fc",
+      "url": "https://github.com/jupyterhub/repo2docker-ghsa-7hg6-c637-68fc",
+      "description": null,
+      "archived": false,
+      "fork": false,
+      "private": true,
+      "open_issues": 0,
+      "open_prs": 1,
+      "pushed_at": "2026-12-09T22:41:54Z",
+      "created_at": "2026-12-09T22:23:58Z",
       "language": null,
       "stars": 0,
       "release": null

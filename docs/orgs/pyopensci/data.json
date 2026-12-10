@@ -1,6 +1,6 @@
 {
   "org": "pyopensci",
-  "fetched_at": "2026-12-09T06:16:10.295Z",
+  "fetched_at": "2026-12-10T06:16:16.134Z",
   "repos": [
     {
       "name": "pyApiToolkit",
@@ -135,7 +135,7 @@
       "pushed_at": "2026-12-09T01:25:41Z",
       "created_at": "2022-10-24T15:06:05Z",
       "language": "Python",
-      "stars": 153,
+      "stars": 154,
       "release": {
         "tag": "v0.4",
         "published_at": "2024-08-01T20:12:13Z",
@@ -221,7 +221,7 @@
       "archived": false,
       "fork": false,
       "private": false,
-      "open_issues": 2,
+      "open_issues": 3,
       "open_prs": 1,
       "pushed_at": "2026-12-07T00:04:40Z",
       "created_at": "2023-12-06T17:13:24Z",
@@ -459,7 +459,7 @@
       "pushed_at": "2026-04-07T15:28:01Z",
       "created_at": "2025-06-24T22:42:42Z",
       "language": null,
-      "stars": 6,
+      "stars": 5,
       "release": null
     },
     {

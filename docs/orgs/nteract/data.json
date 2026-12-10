@@ -1,6 +1,6 @@
 {
   "org": "nteract",
-  "fetched_at": "2026-12-09T06:16:22.913Z",
+  "fetched_at": "2026-12-10T06:16:29.449Z",
   "repos": [
     {
       "name": "old-sidecar",
@@ -29,7 +29,7 @@
       "pushed_at": "2026-07-19T05:45:37Z",
       "created_at": "2015-05-11T01:16:55Z",
       "language": "TypeScript",
-      "stars": 4017,
+      "stars": 4018,
       "release": {
         "tag": "v2.16.5",
         "published_at": "2023-01-10T01:02:49Z",
@@ -832,12 +832,12 @@
       "archived": false,
       "fork": false,
       "private": false,
-      "open_issues": 176,
-      "open_prs": 6,
-      "pushed_at": "2026-12-08T13:52:28Z",
+      "open_issues": 179,
+      "open_prs": 7,
+      "pushed_at": "2026-12-10T00:45:49Z",
       "created_at": "2017-03-16T17:46:24Z",
       "language": "TypeScript",
-      "stars": 2721,
+      "stars": 2722,
       "release": {
         "tag": "v3.15.2",
         "published_at": "2026-12-03T22:29:32Z",
@@ -890,7 +890,7 @@
       "pushed_at": "2026-10-05T23:30:41Z",
       "created_at": "2017-07-06T17:17:53Z",
       "language": "Python",
-      "stars": 6504,
+      "stars": 6503,
       "release": null
     },
     {
@@ -1692,12 +1692,12 @@
       "archived": false,
       "fork": false,
       "private": false,
-      "open_issues": 68,
+      "open_issues": 66,
       "open_prs": 2,
-      "pushed_at": "2026-12-09T06:10:20Z",
+      "pushed_at": "2026-12-10T06:12:23Z",
       "created_at": "2026-02-11T18:18:05Z",
       "language": "TypeScript",
-      "stars": 194,
+      "stars": 195,
       "release": {
         "tag": "v2.11.0-stable.202611261702",
         "published_at": "2026-11-27T03:20:17Z",
@@ -1807,7 +1807,7 @@
       "private": false,
       "open_issues": 0,
       "open_prs": 0,
-      "pushed_at": "2026-12-08T11:19:23Z",
+      "pushed_at": "2026-12-09T10:09:19Z",
       "created_at": "2026-04-21T23:36:44Z",
       "language": "Shell",
       "stars": 1,
@@ -1930,8 +1930,8 @@
       "fork": false,
       "private": false,
       "open_issues": 0,
-      "open_prs": 0,
-      "pushed_at": "2026-12-08T06:05:42Z",
+      "open_prs": 1,
+      "pushed_at": "2026-12-09T19:02:28Z",
       "created_at": "2026-12-03T18:38:24Z",
       "language": "Lean",
       "stars": 0,
