@@ -1,6 +1,6 @@
 {
   "org": "nteract",
-  "fetched_at": "2026-12-12T06:14:32.722Z",
+  "fetched_at": "2026-12-13T06:14:49.355Z",
   "repos": [
     {
       "name": "old-sidecar",
@@ -833,8 +833,8 @@
       "fork": false,
       "private": false,
       "open_issues": 179,
-      "open_prs": 8,
-      "pushed_at": "2026-12-11T23:11:27Z",
+      "open_prs": 12,
+      "pushed_at": "2026-12-13T03:39:33Z",
       "created_at": "2017-03-16T17:46:24Z",
       "language": "TypeScript",
       "stars": 2721,
@@ -1694,7 +1694,7 @@
       "private": false,
       "open_issues": 66,
       "open_prs": 3,
-      "pushed_at": "2026-12-12T06:14:12Z",
+      "pushed_at": "2026-12-13T05:58:36Z",
       "created_at": "2026-02-11T18:18:05Z",
       "language": "TypeScript",
       "stars": 198,
@@ -1807,7 +1807,7 @@
       "private": false,
       "open_issues": 0,
       "open_prs": 0,
-      "pushed_at": "2026-12-11T10:37:47Z",
+      "pushed_at": "2026-12-12T10:19:02Z",
       "created_at": "2026-04-21T23:36:44Z",
       "language": "Shell",
       "stars": 1,
